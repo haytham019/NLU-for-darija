@@ -14,3 +14,4 @@ Happy Coding!!! <3
 - .env structure must match the structure used in .env.example, make sure you check .env.example. 
 - Each developer must create his own .env file. 
 - Do not alter .gitignore file content please :)!!! 
+- Add all libraries that you will work with in the requirements.txt file so all of us can install it without encountering any problem. 

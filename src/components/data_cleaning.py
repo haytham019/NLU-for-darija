@@ -57,7 +57,7 @@ class DataCleaning:
         print(f"Data size after preprocessing: {len(clean)} records")
         dirname = os.path.dirname(self.data_cleaning_config.processed_data_path)
         os.makedirs(dirname , exist_ok=True)
-        clean.to_csv(self.data_cleaning_config.processed_data_path , header=True , index=False)
+        clean.to_csv(self.data_cleaning_config.processed_data_path , index=False)
         print("Cleaning done!")
         return clean 
         

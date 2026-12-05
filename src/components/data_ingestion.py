@@ -30,7 +30,7 @@ class DataIngestion:
         df = self.export_data_as_dataframe()
         raw_data_path = os.path.dirname(self.data_ingestion_config.raw_data_path)
         os.makedirs(raw_data_path , exist_ok=True)
-        df.to_csv(self.data_ingestion_config.raw_data_path, index=False , header=True) 
+        df.to_csv(self.data_ingestion_config.raw_data_path, index=False) 
         print("Data ingestion is completed successfully!")
         return df 
 
