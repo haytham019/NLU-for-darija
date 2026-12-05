@@ -1,0 +1,9 @@
+pymongo 
+scikit-learn 
+pandas 
+numpy 
+matplotlib
+dotenv 
+contractions 
+emoji
+gdown
