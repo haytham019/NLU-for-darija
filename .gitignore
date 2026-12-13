@@ -6,3 +6,12 @@ __pycache__/
 *.pyc 
 main.py
 /logs
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+.cache/
+huggingface/
+wandb/
+runs/

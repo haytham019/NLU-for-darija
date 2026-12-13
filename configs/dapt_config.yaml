@@ -24,7 +24,7 @@ training_args:
   learning_rate: 5.0e-5 
   num_train_epochs: 7 
   weight_decay: .01 
-  warmup_ratio: .06 
+  warmup_steps: .06 
   eval_strategy: epoch 
   save_strategy: epoch 
   save_total_limit: 2 

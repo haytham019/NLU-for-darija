@@ -8,6 +8,6 @@ contractions
 emoji
 gdown
 torch 
-transformers 
+transformers[torch]
 tokenizers 
 datasets

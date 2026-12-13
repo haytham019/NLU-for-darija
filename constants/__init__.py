@@ -7,6 +7,7 @@ DATA_DIR = "data"
 DATA_RAW_DIR = os.path.join(DATA_DIR , "raw")
 DATA_PROCESSED_DIR = os.path.join(DATA_DIR , "processed")
 DATA_SPLITTED_DIR = os.path.join(DATA_DIR , 'splitted')
+DATA_TWIFIL_DIR = os.path.join(DATA_DIR , "twifil")
 
 DATA_RAW_FILE_NAME = os.path.join(DATA_RAW_DIR , "data.csv")
 DATA_PROCESSED_FILE_NAME = os.path.join(DATA_PROCESSED_DIR , "data.csv") 
