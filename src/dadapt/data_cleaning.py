@@ -1,7 +1,7 @@
 import os 
 import pandas as pd
 from configs.data_cleaning_config import DataCleaningConfig
-from utils.normalizers import clean , space_emojis 
+from utils.normalizers import clean 
 
 class DataCleaning: 
     def __init__(self , data_cleaning_config: DataCleaningConfig): 

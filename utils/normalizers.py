@@ -16,23 +16,16 @@ def clean(text: str) -> str:
     text = unicodedata.normalize("NFKC" , text or "").lower()
     text = re.sub(r"https?://\S+|www\.\S+" , "URL" , text.lower())
     text = re.sub(r"@\w+" , "@user" , text)
-    text = re.sub(r"#\w+" , "HASHTAG" , text) 
-    text = emoji.demojize(text)
-    text = ARABIC_MARKS.sub("" , text) 
-    text = re.sub(r"[أإآٱ]" , "ا" , text) 
+    text = re.sub(r"#\w+" , "HASHTAG" , text)  
     text = text.translate(ARABIC_DIGITS)
-    text = space_emojis(text)
-    text = re.sub(r"[^\w\s.,!?؟،:;'\"()\-]" , "" , text)
+    text = re.sub(
+    r"[^\w\s.,!?؟،:;'\"()\-"
+    r"\U0001F000-\U0001FAFF"
+    r"\u2600-\u27BF"
+    r"\uFE0F\u200D]",
+    "",
+    text
+    )
     text = re.sub(r"([^\W\d_])\1{2,}" , r"\1\1" , text)
     text = re.sub(r"([.,!?؟،])\1+" , r"\1" , text)
     return re.sub(r"\s+" , " " , text) 
-
-def space_emojis(text: str) -> str :
-    """Put a space on both sides of every emoji and strip odd symbols from the text between."""
-    parts, pos = [], 0
-    for e in emoji.emoji_list(text):
-        parts.append(ODD_SYMBOLS.sub(" ", text[pos:e["match_start"]]))
-        parts.append(f" {e['emoji']} ")
-        pos = e["match_end"]
-    parts.append(ODD_SYMBOLS.sub(" ", text[pos:]))
-    return "".join(parts)

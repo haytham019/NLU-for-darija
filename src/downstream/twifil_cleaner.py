@@ -2,7 +2,7 @@ import pandas as pd
 from src.logger import logging 
 from configs.twifil_cleaner_config import TwifilCleanerConfig 
 import os 
-from utils.normalizers import clean , space_emojis
+from utils.normalizers import clean
 
 class TwifilCleaner: 
     def __init__(self , twifil_cleaner_config: TwifilCleanerConfig): 

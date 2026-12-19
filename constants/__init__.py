@@ -29,3 +29,11 @@ DATA_TWIFIL_TEST_FILE_NAME = os.path.join(DATA_TWIFIL_SPLITTED_DIR , "test.csv")
 TEST_SIZE= .15
 VALIDATION_SIZE = .15 
 RANDOM_SEED = 42 
+
+LABEL2ID = {"Negative": 0, "Positive": 1, "Neutral": 2}   # must match your cleaner's label map
+ID2LABEL = {v: k for k, v in LABEL2ID.items()}
+
+BASE_MODEL_NAME = "alger-ia/dziribert"
+DAPT_MODEL_PATH = "checkpoints/dapt"
+SENTIMENT_OUTPUT_DIR = "checkpoints/sentiment"
+SENTIMENT_RESULTS_DIR = "results"
