@@ -7,7 +7,8 @@ from transformers import (AutoTokenizer,
     AutoModelForSequenceClassification , 
     DataCollatorWithPadding ,
     Trainer ,
-    TrainingArguments
+    TrainingArguments,
+    set_seed
 )
 from datasets import load_dataset
 from src.logger import logging 
@@ -53,6 +54,7 @@ class SentimentFineTuner:
         tok = AutoTokenizer.from_pretrained(model_path)
         ds = self._load_data(tok)
 
+        set_seed(seed)
         model = AutoModelForSequenceClassification.from_pretrained(
             model_path ,
             num_labels=len(LABEL2ID) ,

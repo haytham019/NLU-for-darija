@@ -3,7 +3,8 @@ from transformers import (
     AutoModelForMaskedLM ,
     DataCollatorForLanguageModeling, 
     Trainer ,
-    TrainingArguments
+    TrainingArguments,
+    set_seed
 ) 
 from datasets import load_dataset 
 from src.logger import logging 
@@ -50,12 +51,14 @@ class DAPTTrainer:
             train_dataset=ds['train'] ,
             eval_dataset=ds['validation']
         ) 
+        set_seed(42)
         base_loss = trainer.evaluate()["eval_loss"]
         print(f"Base Perplexity: {math.exp(base_loss):.2f}")
         logging.info(f"Base Perplexity: {math.exp(base_loss):.2f}")
         logging.info(f"Entering training block")
         trainer.train()
         logging.info(f"Exit training block") 
+        set_seed(42)
         adapted_loss = trainer.evaluate()["eval_loss"]
         print(f"Adapted perplexity: {math.exp(adapted_loss):.2f}")
         logging.info(f"Perplexity after domain adaption: {math.exp(adapted_loss):.2f}")
