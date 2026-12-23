@@ -7,7 +7,7 @@ MODELS = {
 }
 
 if __name__ == "__main__":
-    for seed in [42, 43, 44]:
+    for seed in [42, 43, 44, 45, 46]:
         for name, path in MODELS.items():
             tuner = SentimentFineTuner(SentimentFineTuneConfig())
             results = tuner.initiate(path, f"{name}_final_s{seed}", seed=seed)
