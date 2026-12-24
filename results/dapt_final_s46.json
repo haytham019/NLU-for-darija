@@ -1,0 +1,9 @@
+{
+  "run_name": "dapt_final_s46",
+  "model_path": "checkpoints/dapt",
+  "seed": 46,
+  "test_accuracy": 0.7434343434343434,
+  "test_f1_macro": 0.6952762330544798,
+  "test_recall_macro": 0.6727960496891633,
+  "test_precision_macro": 0.7353699239511774
+}

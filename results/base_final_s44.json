@@ -1,0 +1,9 @@
+{
+  "run_name": "base_final_s44",
+  "model_path": "alger-ia/dziribert",
+  "seed": 44,
+  "test_accuracy": 0.7131313131313132,
+  "test_f1_macro": 0.6524155459736762,
+  "test_recall_macro": 0.6284363492702417,
+  "test_precision_macro": 0.7152443088904553
+}
