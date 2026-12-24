@@ -3,8 +3,6 @@
 2. Create .env file & paste the URL of the google drive folder mentioned in the Resources section. 
 3. After copying the url, run `extract_data.py` file to extract all the data. 
 Happy Coding!!! <3
-## Resources
-- **Shared Google Drive:** [all the dataset, including raw, processed & splitted data](https://drive.google.com/drive/folders/1l7o5t87JIf_1rKA_W8lW_oyrFNHeayXh?dmr=1&ec=wgc-drive-globalnav-goto) 
 
 ## Notes 
 - .env structure must match the structure used in .env.example, make sure you check .env.example. 
